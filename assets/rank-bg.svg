@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="570" viewBox="0 0 390 570" preserveAspectRatio="xMidYMin slice">
+<defs>
+<radialGradient id="sky" cx="60%" cy="17%" r="74%"><stop stop-color="#a989ff"/><stop offset=".32" stop-color="#8658f8"/><stop offset=".7" stop-color="#a997e5"/><stop offset="1" stop-color="#e7e2f3"/></radialGradient>
+<radialGradient id="planet" cx="35%" cy="20%" r="90%"><stop stop-color="#ab78ff"/><stop offset=".45" stop-color="#7747ee"/><stop offset="1" stop-color="#4227dc"/></radialGradient>
+<radialGradient id="glow"><stop stop-color="#fff" stop-opacity=".85"/><stop offset=".25" stop-color="#c6aeff" stop-opacity=".65"/><stop offset="1" stop-color="#c6aeff" stop-opacity="0"/></radialGradient>
+<linearGradient id="fade" x2="0" y2="1"><stop stop-color="#7548f6" stop-opacity="0"/><stop offset="1" stop-color="#f3f3f3" stop-opacity="1"/></linearGradient>
+</defs>
+<rect width="390" height="570" fill="url(#sky)"/>
+<g fill="none" stroke="#eee4ff" opacity=".15" stroke-width=".7">
+<ellipse cx="157" cy="147" rx="226" ry="98" transform="rotate(-17 157 147)"/><ellipse cx="157" cy="147" rx="239" ry="106" transform="rotate(-17 157 147)"/><ellipse cx="157" cy="147" rx="252" ry="114" transform="rotate(-17 157 147)"/><ellipse cx="157" cy="147" rx="265" ry="122" transform="rotate(-17 157 147)"/><ellipse cx="157" cy="147" rx="278" ry="130" transform="rotate(-17 157 147)"/><ellipse cx="157" cy="147" rx="291" ry="138" transform="rotate(-17 157 147)"/><ellipse cx="157" cy="147" rx="304" ry="146" transform="rotate(-17 157 147)"/><ellipse cx="157" cy="147" rx="317" ry="154" transform="rotate(-17 157 147)"/><ellipse cx="157" cy="147" rx="330" ry="162" transform="rotate(-17 157 147)"/><ellipse cx="157" cy="147" rx="343" ry="170" transform="rotate(-17 157 147)"/>
+</g>
+<circle cx="103" cy="115" r="59" fill="#5231e8" opacity=".37"/><circle cx="304" cy="113" r="71" fill="url(#planet)" opacity=".82"/>
+<ellipse cx="306" cy="114" rx="91" ry="18" transform="rotate(-26 306 114)" fill="none" stroke="#5429e9" stroke-width="15" opacity=".96"/>
+<ellipse cx="306" cy="114" rx="91" ry="18" transform="rotate(-26 306 114)" fill="none" stroke="#aa76fa" stroke-width="5" opacity=".7"/>
+<circle cx="159" cy="100" r="58" fill="url(#glow)"/><circle cx="44" cy="96" r="26" fill="url(#glow)"/><circle cx="343" cy="198" r="27" fill="url(#glow)"/>
+<g fill="#fff" opacity=".7"><circle cx="33" cy="97" r="1.5"/><circle cx="95" cy="52" r="1.2"/><circle cx="264" cy="33" r="1.5"/><circle cx="337" cy="117" r="1.6"/><circle cx="180" cy="63" r="1"/></g>
+<path d="M146 13q0 12-10 14 10 2 10 14 1-12 11-14-10-2-11-14Z" fill="#4727e0" opacity=".9"/>
+<rect y="245" width="390" height="325" fill="url(#fade)"/>
+</svg>
