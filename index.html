@@ -15,31 +15,44 @@
 .voucher{height:100dvh;min-height:0;overflow:hidden;display:flex;flex-direction:column;padding-bottom:0;background:#714df3 url("assets/voucher-bg.svg") center top / 100% 240px no-repeat}.voucher-head{flex:0 0 104px;z-index:5}.voucher-slot{flex:0 0 27px;position:relative;z-index:5;margin-bottom:-10px}.voucher-scroll{flex:1;min-height:0;overflow-y:scroll;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior-y:contain;scrollbar-width:none;padding-bottom:0}.voucher-stack{padding-bottom:100dvh}.voucher-event,.voucher-paper{transform-origin:50% 0;scale:var(--fold-scale,1)}.voucher.intro .voucher-event{animation:cardAppear .58s .16s cubic-bezier(.2,.7,.2,1) both}.voucher.intro .voucher-paper{animation:paperAppear .6s .25s cubic-bezier(.2,.7,.2,1) both}
 /* 黑色票槽顶部的凸起和浅色小三角 */
 .voucher-slot {
+  position: relative;
+  z-index: 5;
+  flex: 0 0 32px;
+  height: 32px;
+  margin-bottom: -13px;
   overflow: visible;
+
+  background: #292537;
+  border: 4px solid #c5edef;
+  border-bottom: 0;
+  border-radius: 23px 23px 11px 11px;
+  box-shadow: 0 5px 8px rgba(30, 25, 48, .28);
 }
 
+/* 中间低矮、圆角的凸起 */
 .voucher-slot::before {
   content: "";
   position: absolute;
   left: 50%;
-  top: -21px;
-  width: 106px;
-  height: 22px;
+  top: -13px;
+  width: 86px;
+  height: 15px;
   transform: translateX(-50%);
-  background: #242038;
-  clip-path: polygon(16% 100%, 27% 0, 73% 0, 84% 100%);
+  background: #292537;
+  clip-path: path("M0 15 L10 3 Q12 0 17 0 H69 Q74 0 76 3 L86 15 Z");
   z-index: 1;
 }
 
+/* 凸起里的浅色向下小三角 */
 .voucher-slot::after {
   content: "";
   position: absolute;
   left: 50%;
-  top: -12px;
-  width: 12px;
-  height: 8px;
+  top: -5px;
+  width: 11px;
+  height: 7px;
   transform: translateX(-50%);
-  background: #d8f6ff;
+  background: #d9f7ff;
   clip-path: polygon(0 0, 100% 0, 50% 100%);
   z-index: 2;
 }
