@@ -1,4 +1,3 @@
-票星球页面仿制源码
 
 入口：index.html
 本地预览：在此目录运行 python -m http.server 8000，然后访问 http://localhost:8000
